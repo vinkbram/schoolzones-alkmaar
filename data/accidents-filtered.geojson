@@ -2,12 +2,12 @@
   "type": "FeatureCollection",
   "metadata": {
     "source": "STAR via star-verkeersongevallen.nl (via.software API)",
-    "lastUpdated": "2027-01-01",
-    "dataRange": "20210101 - 20261231",
-    "featureCount": 112,
-    "locationCount": 4255,
+    "lastUpdated": "2027-01-02",
+    "dataRange": "20220101 - 20270101",
+    "featureCount": 95,
+    "locationCount": 3731,
     "note": "Dates are year-level from STAR. New locations detected via daily diff get exact first-seen date.",
-    "filterNote": "Filtered to accidents within 100m school zones (112). Original: 5715 accidents."
+    "filterNote": "Filtered to accidents within 100m school zones (95). Original: 4845 accidents."
   },
   "features": [
     {
@@ -26,7 +26,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 93663,
+        "starId": 82937,
         "area": "schoolzone"
       }
     },
@@ -46,7 +46,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95693,
+        "starId": 84702,
         "area": "schoolzone"
       }
     },
@@ -66,7 +66,7 @@
         "count": 3,
         "description": "",
         "firstSeen": "2026-06-29",
-        "starId": 95840,
+        "starId": 84829,
         "area": "schoolzone"
       }
     },
@@ -86,7 +86,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-09-10",
-        "starId": 95846,
+        "starId": 84833,
         "area": "schoolzone"
       }
     },
@@ -106,7 +106,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95913,
+        "starId": 84893,
         "area": "schoolzone"
       }
     },
@@ -126,7 +126,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95963,
+        "starId": 84940,
         "area": "schoolzone"
       }
     },
@@ -146,7 +146,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96108,
+        "starId": 85069,
         "area": "schoolzone"
       }
     },
@@ -166,7 +166,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95928,
+        "starId": 84909,
         "area": "schoolzone"
       }
     },
@@ -186,7 +186,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-19",
-        "starId": 96171,
+        "starId": 85123,
         "area": "schoolzone"
       }
     },
@@ -206,7 +206,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-29",
-        "starId": 96943,
+        "starId": 85802,
         "area": "schoolzone"
       }
     },
@@ -226,7 +226,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-11-27",
-        "starId": 97393,
+        "starId": 86197,
         "area": "schoolzone"
       }
     },
@@ -246,7 +246,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-06-19",
-        "starId": 97525,
+        "starId": 86309,
         "area": "schoolzone"
       }
     },
@@ -266,7 +266,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-01-01",
-        "starId": 98190,
+        "starId": 86899,
         "area": "schoolzone"
       }
     },
@@ -286,7 +286,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 93797,
+        "starId": 83054,
         "area": "schoolzone"
       }
     },
@@ -306,7 +306,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2025-01-01",
-        "starId": 94668,
+        "starId": 83805,
         "area": "schoolzone"
       }
     },
@@ -326,7 +326,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 94837,
+        "starId": 83953,
         "area": "schoolzone"
       }
     },
@@ -346,7 +346,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95757,
+        "starId": 84758,
         "area": "schoolzone"
       }
     },
@@ -366,7 +366,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95816,
+        "starId": 84809,
         "area": "schoolzone"
       }
     },
@@ -386,7 +386,7 @@
         "count": 3,
         "description": "",
         "firstSeen": "2025-01-01",
-        "starId": 95821,
+        "starId": 84812,
         "area": "schoolzone"
       }
     },
@@ -406,7 +406,7 @@
         "count": 3,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95840,
+        "starId": 84829,
         "area": "schoolzone"
       }
     },
@@ -426,7 +426,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2025-01-01",
-        "starId": 95841,
+        "starId": 84830,
         "area": "schoolzone"
       }
     },
@@ -446,7 +446,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95861,
+        "starId": 84845,
         "area": "schoolzone"
       }
     },
@@ -466,7 +466,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95913,
+        "starId": 84893,
         "area": "schoolzone"
       }
     },
@@ -486,7 +486,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95963,
+        "starId": 84940,
         "area": "schoolzone"
       }
     },
@@ -506,7 +506,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 96023,
+        "starId": 84993,
         "area": "schoolzone"
       }
     },
@@ -526,7 +526,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96154,
+        "starId": 85109,
         "area": "schoolzone"
       }
     },
@@ -546,7 +546,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96244,
+        "starId": 85191,
         "area": "schoolzone"
       }
     },
@@ -566,7 +566,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96254,
+        "starId": 85198,
         "area": "schoolzone"
       }
     },
@@ -586,7 +586,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 96136,
+        "starId": 85094,
         "area": "schoolzone"
       }
     },
@@ -606,7 +606,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 96253,
+        "starId": 85197,
         "area": "schoolzone"
       }
     },
@@ -626,7 +626,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97393,
+        "starId": 86197,
         "area": "schoolzone"
       }
     },
@@ -646,7 +646,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2025-01-01",
-        "starId": 97469,
+        "starId": 86263,
         "area": "schoolzone"
       }
     },
@@ -666,7 +666,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97494,
+        "starId": 86283,
         "area": "schoolzone"
       }
     },
@@ -686,7 +686,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97525,
+        "starId": 86309,
         "area": "schoolzone"
       }
     },
@@ -706,7 +706,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 98190,
+        "starId": 86899,
         "area": "schoolzone"
       }
     },
@@ -726,7 +726,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2025-01-01",
-        "starId": 98839,
+        "starId": 87474,
         "area": "schoolzone"
       }
     },
@@ -746,7 +746,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 93702,
+        "starId": 82970,
         "area": "schoolzone"
       }
     },
@@ -766,7 +766,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97677,
+        "starId": 86446,
         "area": "schoolzone"
       }
     },
@@ -786,7 +786,7 @@
         "count": 3,
         "description": "",
         "firstSeen": "2024-01-01",
-        "starId": 95762,
+        "starId": 84761,
         "area": "schoolzone"
       }
     },
@@ -806,7 +806,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97630,
+        "starId": 86403,
         "area": "schoolzone"
       }
     },
@@ -826,7 +826,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 94636,
+        "starId": 83775,
         "area": "schoolzone"
       }
     },
@@ -846,7 +846,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 94687,
+        "starId": 83823,
         "area": "schoolzone"
       }
     },
@@ -866,7 +866,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 94837,
+        "starId": 83953,
         "area": "schoolzone"
       }
     },
@@ -886,7 +886,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95613,
+        "starId": 84631,
         "area": "schoolzone"
       }
     },
@@ -906,7 +906,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95821,
+        "starId": 84812,
         "area": "schoolzone"
       }
     },
@@ -926,7 +926,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95831,
+        "starId": 84820,
         "area": "schoolzone"
       }
     },
@@ -946,7 +946,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95913,
+        "starId": 84893,
         "area": "schoolzone"
       }
     },
@@ -966,7 +966,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2024-01-01",
-        "starId": 95963,
+        "starId": 84940,
         "area": "schoolzone"
       }
     },
@@ -986,7 +986,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 96190,
+        "starId": 85142,
         "area": "schoolzone"
       }
     },
@@ -1006,7 +1006,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96194,
+        "starId": 85146,
         "area": "schoolzone"
       }
     },
@@ -1026,7 +1026,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96244,
+        "starId": 85191,
         "area": "schoolzone"
       }
     },
@@ -1046,7 +1046,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96292,
+        "starId": 85232,
         "area": "schoolzone"
       }
     },
@@ -1066,7 +1066,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2024-01-01",
-        "starId": 97319,
+        "starId": 86129,
         "area": "schoolzone"
       }
     },
@@ -1086,7 +1086,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97393,
+        "starId": 86197,
         "area": "schoolzone"
       }
     },
@@ -1106,7 +1106,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2024-01-01",
-        "starId": 97712,
+        "starId": 86474,
         "area": "schoolzone"
       }
     },
@@ -1126,7 +1126,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 98190,
+        "starId": 86899,
         "area": "schoolzone"
       }
     },
@@ -1146,7 +1146,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2024-01-01",
-        "starId": 100190,
+        "starId": 88676,
         "area": "schoolzone"
       }
     },
@@ -1166,7 +1166,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 100287,
+        "starId": 88758,
         "area": "schoolzone"
       }
     },
@@ -1186,7 +1186,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97832,
+        "starId": 86576,
         "area": "schoolzone"
       }
     },
@@ -1206,7 +1206,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2024-01-01",
-        "starId": 97859,
+        "starId": 86603,
         "area": "schoolzone"
       }
     },
@@ -1226,7 +1226,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 102091,
+        "starId": 90363,
         "area": "schoolzone"
       }
     },
@@ -1246,7 +1246,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 94837,
+        "starId": 83953,
         "area": "schoolzone"
       }
     },
@@ -1266,7 +1266,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95796,
+        "starId": 84791,
         "area": "schoolzone"
       }
     },
@@ -1286,7 +1286,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2023-01-01",
-        "starId": 95851,
+        "starId": 84837,
         "area": "schoolzone"
       }
     },
@@ -1306,7 +1306,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95896,
+        "starId": 84876,
         "area": "schoolzone"
       }
     },
@@ -1326,7 +1326,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95913,
+        "starId": 84893,
         "area": "schoolzone"
       }
     },
@@ -1346,7 +1346,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96257,
+        "starId": 85201,
         "area": "schoolzone"
       }
     },
@@ -1366,7 +1366,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96340,
+        "starId": 85274,
         "area": "schoolzone"
       }
     },
@@ -1386,7 +1386,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 96503,
+        "starId": 85412,
         "area": "schoolzone"
       }
     },
@@ -1406,7 +1406,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2023-01-01",
-        "starId": 96979,
+        "starId": 85833,
         "area": "schoolzone"
       }
     },
@@ -1426,7 +1426,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2023-01-01",
-        "starId": 97494,
+        "starId": 86283,
         "area": "schoolzone"
       }
     },
@@ -1446,7 +1446,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 99113,
+        "starId": 87712,
         "area": "schoolzone"
       }
     },
@@ -1466,7 +1466,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 99673,
+        "starId": 88212,
         "area": "schoolzone"
       }
     },
@@ -1486,7 +1486,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 98028,
+        "starId": 86758,
         "area": "schoolzone"
       }
     },
@@ -1506,7 +1506,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 100350,
+        "starId": 88816,
         "area": "schoolzone"
       }
     },
@@ -1526,7 +1526,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95750,
+        "starId": 84751,
         "area": "schoolzone"
       }
     },
@@ -1546,7 +1546,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95803,
+        "starId": 84798,
         "area": "schoolzone"
       }
     },
@@ -1566,7 +1566,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 94837,
+        "starId": 83953,
         "area": "schoolzone"
       }
     },
@@ -1586,7 +1586,7 @@
         "count": 2,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95796,
+        "starId": 84791,
         "area": "schoolzone"
       }
     },
@@ -1606,7 +1606,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95830,
+        "starId": 84819,
         "area": "schoolzone"
       }
     },
@@ -1626,7 +1626,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 95896,
+        "starId": 84876,
         "area": "schoolzone"
       }
     },
@@ -1646,7 +1646,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 96023,
+        "starId": 84993,
         "area": "schoolzone"
       }
     },
@@ -1666,7 +1666,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96121,
+        "starId": 85081,
         "area": "schoolzone"
       }
     },
@@ -1686,7 +1686,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-10-04",
-        "starId": 96280,
+        "starId": 85222,
         "area": "schoolzone"
       }
     },
@@ -1706,7 +1706,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97066,
+        "starId": 85902,
         "area": "schoolzone"
       }
     },
@@ -1726,7 +1726,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97441,
+        "starId": 86239,
         "area": "schoolzone"
       }
     },
@@ -1746,7 +1746,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 97623,
+        "starId": 86398,
         "area": "schoolzone"
       }
     },
@@ -1766,7 +1766,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2022-01-01",
-        "starId": 100661,
+        "starId": 89100,
         "area": "schoolzone"
       }
     },
@@ -1786,7 +1786,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2022-01-01",
-        "starId": 99130,
+        "starId": 87728,
         "area": "schoolzone"
       }
     },
@@ -1806,7 +1806,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2022-01-01",
-        "starId": 99560,
+        "starId": 88109,
         "area": "schoolzone"
       }
     },
@@ -1826,7 +1826,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 100161,
+        "starId": 88651,
         "area": "schoolzone"
       }
     },
@@ -1846,7 +1846,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2022-01-01",
-        "starId": 101156,
+        "starId": 89534,
         "area": "schoolzone"
       }
     },
@@ -1866,7 +1866,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 99376,
+        "starId": 87949,
         "area": "schoolzone"
       }
     },
@@ -1886,7 +1886,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 100188,
+        "starId": 88674,
         "area": "schoolzone"
       }
     },
@@ -1906,347 +1906,7 @@
         "count": 1,
         "description": "",
         "firstSeen": "2026-06-13",
-        "starId": 120151,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.738433361053467,
-          52.649306107935956
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2021-01-01",
-        "starId": 95750,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.731234312057495,
-          52.6358236864385
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2021-01-01",
-        "starId": 94837,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.73835825920105,
-          52.63446935552895
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2021-01-01",
-        "starId": 95713,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.73909854888916,
-          52.633528461539385
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 95821,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.739243388175964,
-          52.634544235496236
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 95851,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.739506244659424,
-          52.63292940430472
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 95896,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.739586710929871,
-          52.634169834378184
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "letsel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 95913,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.740884900093079,
-          52.629360936927185
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "letsel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-10-04",
-        "starId": 96127,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.741008281707764,
-          52.6280585040827
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-10-04",
-        "starId": 96142,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.7410619258880615,
-          52.62847203071078
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-10-04",
-        "starId": 96148,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.741678833961487,
-          52.628807407704755
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 2,
-        "description": "",
-        "firstSeen": "2026-10-04",
-        "starId": 96244,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.742140173912048,
-          52.61937354219489
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 2,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 96293,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.743695855140686,
-          52.61910322889051
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 96540,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.750009775161743,
-          52.617214245959644
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2021-01-01",
-        "starId": 97623,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.750546216964722,
-          52.61709048216389
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 97712,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.760620594024658,
-          52.66050683209767
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "letsel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2026-06-13",
-        "starId": 99604,
-        "area": "schoolzone"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.764515161514282,
-          52.643154576955766
-        ]
-      },
-      "properties": {
-        "date": "2021-01-01",
-        "severity": "materieel",
-        "year": 2021,
-        "count": 1,
-        "description": "",
-        "firstSeen": "2021-01-01",
-        "starId": 100190,
+        "starId": 106351,
         "area": "schoolzone"
       }
     }
